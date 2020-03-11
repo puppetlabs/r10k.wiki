@@ -24,6 +24,9 @@ In no specific order...
 ### Not yet prioritized
 
 * Windows support?
-  * Does puppetserver support Windows? No, but `puppet apply` works on windows
+  * Does puppetserver support Windows?
+    * No, but `puppet apply` works on windows
+    * Some workflows use `puppetfile install`, eg editors like RubyMine
   * How many people need this? How difficult will this be? (Probably high cost)
+    * it looks like it currently *mostly works* except for the weird fiddly windows things that take forever to resolve properly.
   * Willing to prioritize this if there's demand, but won't immediately jump this to the front of the queue
