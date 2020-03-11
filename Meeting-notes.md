@@ -19,4 +19,7 @@ In no specific order...
 * Performance/parallelization
   * Shallow clones (see also: puppetlabs-stdlib)
   * Fast checking for Puppetfile module status - checking if an on-disk module takes 80ms, some PE customers have 1000+ modules. There should be opt-in functionality for skipping this check.
-  * Two phase plan/apply update process - check the status of the world, perform git fetches and module updates, and then apply all changes at once
+  * Two phase plan/apply update process
+    * Phase 1: fetch sources, download modules, check versions, see what sources/environments/modules need to be changed
+    * Phase 2: apply all environment/module changes in parallel
+  * [DNS queries and overly aggressive module deprecation checking](https://github.com/puppetlabs/r10k/issues/696)
